@@ -12,7 +12,7 @@ Eu sou um desenvolvedor de software, cursei o Ensino médio técnico no Institut
   [![GitHub Streak](https://streak-stats.demolab.com?user=OtavioMaci3l&theme=transparent&locale=pt_BR&hide_border=true)](https://git.io/streak-stats) 
 
   ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=OtavioMaci3l&theme=transparent&layout=compact&card_width=290&langs_count=4&locale=pt-br&hide_border=true)
-  ![Github Stats](https://github-readme-stats.vercel.app/api?username=OtavioMaci3l&show_icons=true&theme=transparent&hide=issues&hide_title=true&locale=pt-br&hide_border=true)
+  ![Github Stats](https://github-stats-extended.vercel.app/api?username=OtavioMaci3l&show_icons=true&theme=transparent&hide=issues&hide_title=true&locale=pt-br&hide_border=true)
 </div>
 
 <div align="center">
